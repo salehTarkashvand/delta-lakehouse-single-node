@@ -1,0 +1,59 @@
+{
+  "environment": {
+    "machine": "Apple M1",
+    "ram_gb": 8,
+    "spark_master": "local[2]",
+    "driver_memory": "3g"
+  },
+  "benchmarks": [
+    {
+      "operation": "full_read",
+      "time_sec": 6.5124,
+      "mem_before_mb": 116.91,
+      "mem_after_mb": 56.92,
+      "mem_delta_mb": -59.98
+    },
+    {
+      "operation": "filtered_read_status_completed",
+      "time_sec": 0.495,
+      "mem_before_mb": 58.52,
+      "mem_after_mb": 60.16,
+      "mem_delta_mb": 1.64
+    },
+    {
+      "operation": "aggregation_sum_amount",
+      "time_sec": 1.7575,
+      "mem_before_mb": 60.44,
+      "mem_after_mb": 59.27,
+      "mem_delta_mb": -1.17
+    },
+    {
+      "operation": "time_travel_version_3",
+      "time_sec": 0.4322,
+      "mem_before_mb": 69.86,
+      "mem_after_mb": 70.3,
+      "mem_delta_mb": 0.44
+    },
+    {
+      "operation": "time_travel_version_2",
+      "time_sec": 1.0841,
+      "mem_before_mb": 70.3,
+      "mem_after_mb": 56.45,
+      "mem_delta_mb": -13.84
+    },
+    {
+      "operation": "time_travel_version_1",
+      "time_sec": 0.9299,
+      "mem_before_mb": 56.45,
+      "mem_after_mb": 58.45,
+      "mem_delta_mb": 2.0
+    },
+    {
+      "operation": "time_travel_version_0",
+      "time_sec": 0.8468,
+      "mem_before_mb": 58.45,
+      "mem_after_mb": 58.59,
+      "mem_delta_mb": 0.14
+    }
+  ]
+}
