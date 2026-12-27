@@ -1,0 +1,13 @@
+{
+  "rows": 200000,
+  "ingestion_time_sec": 10.497446775436401,
+  "delta_log_files": 2,
+  "delta_version": 1,
+  "columns": [
+    "transaction_id",
+    "customer_id",
+    "amount",
+    "transaction_date",
+    "status"
+  ]
+}
