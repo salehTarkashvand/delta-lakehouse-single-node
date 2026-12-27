@@ -1,0 +1,9 @@
+{
+  "new_records": 20000,
+  "modified_records": 10000,
+  "batch_total": 30000,
+  "merge_time_sec": 5.319859266281128,
+  "final_row_count": 220000,
+  "expected_final_count": 220000,
+  "match": true
+}
