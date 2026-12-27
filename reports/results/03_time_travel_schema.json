@@ -1,0 +1,14 @@
+{
+  "history_versions": 2,
+  "version_before_accident": 1,
+  "completed_before_accident": 183419,
+  "time_travel_read_sec": 1.2798378467559814,
+  "columns_after_evolution": [
+    "transaction_id",
+    "customer_id",
+    "amount",
+    "transaction_date",
+    "status",
+    "channel"
+  ]
+}
